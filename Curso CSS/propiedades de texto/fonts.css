@@ -1,0 +1,11 @@
+@font-face {
+  font-family: "santiago";
+  src: url("fonts/static/Montserrat-Regular.ttf") format("truetype");
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: "santiago_black";
+  src: url("fonts/static/Montserrat-Black.ttf") format("truetype");
+  font-weight: 900;
+}

@@ -1,0 +1,23 @@
+p {
+  color: red;
+  /*Se pueden poner mas tipografías separadas por coma para que el navegador cargue la primera que encuentre*/
+  font-family: santiago;
+  /*En caso de querer usar una tipografía que contien espacios en su nombre debemos usar comillas simples*/
+  /*font-family: 'Lucida sans' */
+  font-size: 15px;
+
+  /*Define el ancho del texto. Bold equivale a 700 y bolder va al siguiente ancho del por defecto.*/
+  font-weight: bold;
+  /*Define la orientación del texto*/
+  font-style: italic;
+  /*Alinear el texto en su contenedor*/
+  text-align: center;
+  /*Decoración del texto*/
+  text-decoration: underline;
+  /**Define el espaciado entre lineas de texto*/
+  line-height: normal;
+  /*Espacio enttre letras*/
+  letter-spacing: normal;
+  /*Transformación de texto. Mayúsculas, minúsculas...*/
+  text-transform: capitalize;
+}

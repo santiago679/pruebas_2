@@ -1,0 +1,21 @@
+body {
+  margin: 0;
+}
+
+.box {
+  height: 100px;
+  width: 100px;
+  background: red;
+  margin: 10px;
+}
+
+.deffault {
+  border: 15px solid;
+  padding: 25px;
+}
+
+.new {
+  box-sizing: border-box;
+  border: 15px solid;
+  padding: 25px;
+}

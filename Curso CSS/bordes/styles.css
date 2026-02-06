@@ -1,0 +1,14 @@
+div{
+    background: red;
+    width: 150px;
+    margin: auto;
+    text-align: center;
+    
+    border-width: 5px;
+    border-color: black;
+    border-style: solid;
+    border-radius: 15px;
+    /*El border-radius se puede dar tanto en pixeles como en porcentaje, siendo los px los más comunes*/
+    border: 15px solid black ;
+    /*La propiedad border agrupa el tamaño, estilo y color en uno. El radio va por separado*/
+}
